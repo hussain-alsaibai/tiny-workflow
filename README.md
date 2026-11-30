@@ -55,7 +55,7 @@ Existing workflow engines — Prefect, Airflow, Temporal — are enterprise-grad
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-workflow.git
+pip install git+https://github.com/hussain-alsaibai/tiny-workflow.git
 ```
 
 Or copy `tiny_workflow.py` into your project. It's one file, zero dependencies.
